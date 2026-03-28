@@ -1,0 +1,60 @@
+# ——— Compiled class files ———
+*.class
+
+# ——— Package / archive files ———
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# ——— Eclipse IDE ———
+.project
+.classpath
+.settings/
+bin/
+.metadata/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+
+# ——— IntelliJ IDEA ———
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ——— VS Code ———
+.vscode/
+
+# ——— NetBeans ———
+nbproject/private/
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# ——— Build tools ———
+target/
+build/
+
+# ——— OS artifacts ———
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ——— Log files ———
+*.log
+hs_err_pid*
+
+# ——— Environment / local config ———
+.env
+.env.local
